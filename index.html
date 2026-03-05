@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jin Teko — Sebutkan Permintaanmu</title>
+  <meta name="description" content="Temui Jin Teko dan sebutkan 3 permintaanmu. Game interaktif lampu ajaib." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Raleway:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style_web1.css" />
+</head>
+
+<body>
+
+  <div class="stars-container" id="starsContainer"></div>
+  <div class="magic-particles" id="magicParticles"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="main-wrapper">
+    <div class="card-container">
+
+      <div class="header-section">
+        <div class="lamp-wrapper">
+          <div class="lamp-glow"></div>
+          <div class="lamp-emoji">🪔</div>
+          <div class="smoke smoke-1"></div>
+          <div class="smoke smoke-2"></div>
+          <div class="smoke smoke-3"></div>
+        </div>
+        <h1 class="title">Jin Teko</h1>
+        <p class="subtitle">✦ Penjaga Lampu Ajaib ✦</p>
+        <div class="divider">
+          <span class="divider-gem">◆</span>
+          <span class="divider-line"></span>
+          <span class="divider-gem">◆</span>
+        </div>
+        <p class="greeting" id="greetingText"></p>
+      </div>
+
+      <form class="wish-form" id="wishForm" novalidate>
+
+        <!-- ✦ NAMA PEMAIN (BARU) -->
+        <div class="wish-group name-group" id="nameGroup">
+          <label class="wish-label" for="playerName">
+            <span class="wish-number">👤</span> Namamu
+          </label>
+          <div class="input-wrapper">
+            <span class="input-icon">✍️</span>
+            <input type="text" id="playerName" name="playerName" class="wish-input name-input"
+              placeholder="Siapa namamu, wahai pengunjung?" autocomplete="off" maxlength="50" />
+            <div class="input-shine"></div>
+          </div>
+        </div>
+
+        <div class="wish-group" id="wishGroup1">
+          <label class="wish-label" for="wish1">
+            <span class="wish-number">①</span> Permintaan Pertama
+          </label>
+          <div class="input-wrapper">
+            <span class="input-icon">✨</span>
+            <input type="text" id="wish1" name="wish1" class="wish-input" placeholder="Ucapkan permintaan pertamamu..."
+              autocomplete="off" maxlength="120" />
+            <div class="input-shine"></div>
+          </div>
+          <div class="char-count" id="count1">0 / 120</div>
+        </div>
+
+        <div class="wish-group" id="wishGroup2">
+          <label class="wish-label" for="wish2">
+            <span class="wish-number">②</span> Permintaan Kedua
+          </label>
+          <div class="input-wrapper">
+            <span class="input-icon">🌟</span>
+            <input type="text" id="wish2" name="wish2" class="wish-input" placeholder="Ucapkan permintaan keduamu..."
+              autocomplete="off" maxlength="120" />
+            <div class="input-shine"></div>
+          </div>
+          <div class="char-count" id="count2">0 / 120</div>
+        </div>
+
+        <div class="wish-group" id="wishGroup3">
+          <label class="wish-label" for="wish3">
+            <span class="wish-number">③</span> Permintaan Ketiga
+          </label>
+          <div class="input-wrapper">
+            <span class="input-icon">💫</span>
+            <input type="text" id="wish3" name="wish3" class="wish-input" placeholder="Ucapkan permintaan terakhirmu..."
+              autocomplete="off" maxlength="120" />
+            <div class="input-shine"></div>
+          </div>
+          <div class="char-count" id="count3">0 / 120</div>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submitBtn">
+          <span class="btn-glow"></span>
+          <span class="btn-text">🪄 Kabulkan Permintaanku!</span>
+          <span class="btn-sparkle">✦</span>
+        </button>
+
+        <div class="status-bar" id="statusBar">
+          <span class="status-dot" id="statusDot"></span>
+          <span class="status-text" id="statusText">Menghubungkan ke dunia ajaib...</span>
+        </div>
+
+      </form>
+
+      <div class="footer-section">
+        <p>🔮 Setiap permintaan tersalurkan ke alam gaib 🔮</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <script src="script_web1.js"></script>
+</body>
+
+</html>
